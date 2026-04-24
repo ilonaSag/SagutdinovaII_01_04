@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18EACC8A-4DE3-4B9F-AF48-993658D04624}|SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj|C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\sagutdinovaii_01_04\\mobile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18EACC8A-4DE3-4B9F-AF48-993658D04624}|SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj|solutionrelative:sagutdinovaii_01_04\\mobile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18EACC8A-4DE3-4B9F-AF48-993658D04624}|SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj|C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\sagutdinovaii_01_04\\mobilechild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18EACC8A-4DE3-4B9F-AF48-993658D04624}|SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj|solutionrelative:sagutdinovaii_01_04\\mobilechild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18EACC8A-4DE3-4B9F-AF48-993658D04624}|SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj|C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\sagutdinovaii_01_04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18EACC8A-4DE3-4B9F-AF48-993658D04624}|SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj|solutionrelative:sagutdinovaii_01_04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B1C90B1-8E15-4A51-8D66-E1B66E1FCDB7}|TestMobile\\TestMobile.csproj|c:\\users\\st310-04\\desktop\\sagutdinova\\sagutdinovaii_01_04\\testmobile\\testmobile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B1C90B1-8E15-4A51-8D66-E1B66E1FCDB7}|TestMobile\\TestMobile.csproj|solutionrelative:testmobile\\testmobile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B1C90B1-8E15-4A51-8D66-E1B66E1FCDB7}|TestMobile\\TestMobile.csproj|C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\testmobile\\testmobile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3B1C90B1-8E15-4A51-8D66-E1B66E1FCDB7}|TestMobile\\TestMobile.csproj|solutionrelative:testmobile\\testmobile.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18EACC8A-4DE3-4B9F-AF48-993658D04624}|SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj|C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\sagutdinovaii_01_04\\sagutdinovaii_01_04.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{18EACC8A-4DE3-4B9F-AF48-993658D04624}|SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj|solutionrelative:sagutdinovaii_01_04\\sagutdinovaii_01_04.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TestMobile.csproj",
+              "DocumentMoniker": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\TestMobile\\TestMobile.csproj",
+              "RelativeDocumentMoniker": "TestMobile\\TestMobile.csproj",
+              "ToolTip": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\TestMobile\\TestMobile.csproj",
+              "RelativeToolTip": "TestMobile\\TestMobile.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-24T08:28:23.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SagutdinovaII_01_04",
+              "DocumentMoniker": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj",
+              "RelativeDocumentMoniker": "SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj",
+              "ToolTip": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj",
+              "RelativeToolTip": "SagutdinovaII_01_04\\SagutdinovaII_01_04.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-24T08:23:00.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestMobile.cs",
+              "DocumentMoniker": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\TestMobile\\TestMobile.cs",
+              "RelativeDocumentMoniker": "TestMobile\\TestMobile.cs",
+              "ToolTip": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\TestMobile\\TestMobile.cs",
+              "RelativeToolTip": "TestMobile\\TestMobile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:14:28.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MobileChild.cs",
+              "DocumentMoniker": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\SagutdinovaII_01_04\\MobileChild.cs",
+              "RelativeDocumentMoniker": "SagutdinovaII_01_04\\MobileChild.cs",
+              "ToolTip": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\SagutdinovaII_01_04\\MobileChild.cs",
+              "RelativeToolTip": "SagutdinovaII_01_04\\MobileChild.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABEAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:12:59.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Mobile.cs",
+              "DocumentMoniker": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\SagutdinovaII_01_04\\Mobile.cs",
+              "RelativeDocumentMoniker": "SagutdinovaII_01_04\\Mobile.cs",
+              "ToolTip": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\SagutdinovaII_01_04\\Mobile.cs",
+              "RelativeToolTip": "SagutdinovaII_01_04\\Mobile.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAqwBoAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:12:44.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\SagutdinovaII_01_04\\Program.cs",
+              "RelativeDocumentMoniker": "SagutdinovaII_01_04\\Program.cs",
+              "ToolTip": "C:\\Users\\st310-04\\Desktop\\sagutdinova\\SagutdinovaII_01_04\\SagutdinovaII_01_04\\Program.cs",
+              "RelativeToolTip": "SagutdinovaII_01_04\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T08:12:30.53Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 170,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

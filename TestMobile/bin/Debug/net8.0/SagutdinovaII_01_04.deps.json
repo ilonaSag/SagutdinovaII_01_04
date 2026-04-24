@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SagutdinovaII_01_04/1.0.0": {
+        "runtime": {
+          "SagutdinovaII_01_04.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SagutdinovaII_01_04/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
